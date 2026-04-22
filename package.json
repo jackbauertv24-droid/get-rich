@@ -1,0 +1,15 @@
+{
+  "name": "get-rich",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/backend",
+    "dev:web": "npm run dev --workspace=packages/web-client",
+    "build": "npm run build --workspace=packages/backend && npm run build --workspace=packages/web-client",
+    "start": "npm run start --workspace=packages/backend",
+    "test": "npm run test --workspace=packages/backend"
+  }
+}
